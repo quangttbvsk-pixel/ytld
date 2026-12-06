@@ -1,0 +1,4 @@
+title: Hệ thống báo cáo y tế lao động – CDC Hà Nội
+lang: vi
+plugins:
+  - jekyll-github-metadata
